@@ -1,0 +1,26 @@
+{
+  "name": "TextEditor2Hotkeys",
+  "bundle_version": "1.0.0",
+  "bundle_description": "Text editor 2 hotkeys",
+  "required": false,
+  "feature_flag": "",
+  "plugins": [
+    {
+      "plugin_name": "TextEditor2Hotkeys",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "hotkey",
+      "plugin_data": {
+        "files": [
+          "TextEditor2Hotkeys.json"
+        ]
+      },
+      "description": "Text editor 2 hotkeys",
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "z0cp/P2UeqYORzkYGKnHq\u002BzbxjytW2vNBoQ2iXnR0xnPdnIC5ru\u002BDIOp1QRMdb9YJ7E6x3q4Q4ZRgd11gLGkcUqRQ4fbS4n86tYh1vlBXm/7/GO6pBFsO81i7hS/1/YnvrUqx41H8UBePiHvly4RKQ9TFW2NC262YVBLXDwa3lE=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

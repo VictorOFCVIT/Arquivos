@@ -1,0 +1,56 @@
+{
+  "Sources": [
+    {
+      "Id": "e2aeafc1-6128-4215-9841-b14b6daf78ae",
+      "Name": "Prefabs",
+      "URL": "https://gmpm.gamemaker.io/",
+      "URLSearchPath": "-/verdaccio/data/packages",
+      "ReleaseStage": "Release",
+      "Scopes": "@gm-prefabs",
+      "Username": null,
+      "Password": null,
+      "InstallSubdirectory": "Prefabs",
+      "IsDefault": true,
+      "ForceAllPackagesVisible": false
+    },
+    {
+      "Id": "5da8e5a2-e41f-4e04-9b66-874a56f1df7e",
+      "Name": "IDE Prefabs",
+      "URL": "https://gmpm.gamemaker.io/",
+      "URLSearchPath": "-/verdaccio/data/packages",
+      "ReleaseStage": "Release",
+      "Scopes": "@gm-ide-prefabs",
+      "Username": null,
+      "Password": null,
+      "InstallSubdirectory": "IDE Prefabs",
+      "IsDefault": true,
+      "ForceAllPackagesVisible": false
+    },
+    {
+      "Id": "2b52c85f-7d0f-4c9c-9f92-ccbc032f31be",
+      "Name": "GM Tools",
+      "URL": "https://gmpm.gamemaker.io/",
+      "URLSearchPath": "-/verdaccio/data/packages",
+      "ReleaseStage": "Release",
+      "Scopes": "@gm-tools",
+      "Username": null,
+      "Password": null,
+      "InstallSubdirectory": "GMTools",
+      "IsDefault": true,
+      "ForceAllPackagesVisible": false
+    },
+    {
+      "Id": "0208d016-f07f-403c-a48f-6d0271df6116",
+      "Name": "Localisation",
+      "URL": "https://gmpm.gamemaker.io/",
+      "URLSearchPath": "-/verdaccio/data/packages",
+      "ReleaseStage": "Release",
+      "Scopes": "@localisation_plugins",
+      "Username": null,
+      "Password": null,
+      "InstallSubdirectory": "LocalisationPlugins",
+      "IsDefault": true,
+      "ForceAllPackagesVisible": false
+    }
+  ]
+}

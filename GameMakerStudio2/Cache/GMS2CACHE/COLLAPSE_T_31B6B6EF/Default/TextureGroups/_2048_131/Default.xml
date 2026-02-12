@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureGroup>
+  <texture scale="1" mipsToGenerate="0" texwidth="64" texheight="256">default_0.bz2</texture>
+  <tpe x="0" y="2" tpage="default_0.bz2">spr_parede_COLLAPSE THE WORLD BREATHES NULLVEIL_456121ec-104a-4c2f-bce4-45ee9cb05636.tpe</tpe>
+  <tpe x="0" y="70" tpage="default_0.bz2">spr_player_COLLAPSE THE WORLD BREATHES NULLVEIL_1c65706d-3302-4c7d-82dc-5b2a33256d2d.tpe</tpe>
+</TextureGroup>

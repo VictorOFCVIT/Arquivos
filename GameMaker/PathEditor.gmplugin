@@ -1,0 +1,61 @@
+{
+  "name": "PathEditor",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "PathEditor",
+      "localised_name": "path_editor_name",
+      "plugin_version": "1.0",
+      "type": "Resource Editor",
+      "plugin_data": {
+        "Editable": [
+          {
+            "ResourceType": "GMPath",
+            "MinVersion": "2.0",
+            "MaxVersion": "0.0"
+          }
+        ]
+      },
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "PathEditor",
+          "version": "1.0",
+          "path": "PathEditor.dll",
+          "checksum": "hVbBhwRlefSCM/Hm1kVnuvYJh0mpJfVCkaLmY8UeGvc="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        },
+        {
+          "dependency_name": "PathEditingHotkeys",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "PathEditorGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "Skins": [
+          "PathEditorGUI/Skins/Dark",
+          "PathEditorGUI/Skins/Light"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "CYmfsonSiGNf1pAc0ZLgDCHzYj1sxmP23hjuKfeakLa\u002B6rXSd8XfOBsfJtvWOOLJWixeN0nBOeKezGi9AwFeJkDPVrMqdsKbzJEBkCvTKCN/1rmPnSVSvBY6HCXfBg1bqW4CQR7GAgnBqyUl98Ul5IJyBdeosDtoZv5yNpQGnuU=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "WindowsAdapters",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "WindowsAdapters",
+      "localised_name": "windows_adapters_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "WindowsAdapters",
+          "version": "1.0",
+          "path": "WindowsAdapters.dll",
+          "checksum": "k9R8AJElMEfaotO4tR33M\u002BXfw2UCJxOlAB7v\u002BcQW8E0="
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "WFTMlcM/a47JcUk40OAFeQb1CZG0CBLJlYassXS\u002Bn1ubpKzGEE/QlFMvj5a1ZXb4QmwNtgrmIvI9f5D8HLKreNAdYpsTngrT7T\u002BWq6O/CFYCrGbGg6j/02\u002B2PVOlIh7EdaWyT9pA8nG2NGhFyY7kfcLiJ1mLERf3WUUA8roNrgQ=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

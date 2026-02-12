@@ -1,0 +1,38 @@
+{
+  "name": "BookmarkPlugins",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "BookmarkPlugins",
+      "localised_name": "BookmarkPlugins_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "BookmarkPlugins",
+          "version": "1.0",
+          "path": "BookmarkPlugins.dll",
+          "checksum": "Bqt1agf9nMqb47xlNp7qKJGit5b8xFwU06cWgMZf8Jc="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        },
+        {
+          "dependency_name": "CodeEditor2",
+          "version": "^1.0"
+        }
+      ]
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "MBIB9CXTVyw6MRnk2jjw1TF1CK4LiSWHmS2lwjI1pmmnzGx1IbTy5TrBxQs5UwENkBnGqiE22bqX9GjJDCb9BmhTY2HldyUhfkwLDEr1hCt6Wh9eF99IQBAebSetnM7A9EaH8qlo8pNI2z9GeDHvQVKbPNKXSQd7mswe25rPQIY=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

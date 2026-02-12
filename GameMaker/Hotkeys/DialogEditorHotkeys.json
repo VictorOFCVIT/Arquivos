@@ -1,0 +1,103 @@
+{
+  "$HotkeyCollection": "v1",
+  "Hotkeys": [
+    {
+      "$Hotkey": "v1",
+      "Combo": [
+        {
+          "$HotkeyCombo": "v1",
+          "Keys": "E",
+          "Modifier": "Control, Shift"
+        }
+      ],
+      "Description": "Internal dev command",
+      "IsListed": false,
+      "Localisation": "",
+      "Name": "Open Dialog Editor",
+      "PlatformOverrides": [
+        {
+          "$PlatformOverride": "v0",
+          "Combo": [
+            {
+              "$HotkeyCombo": "v1",
+              "Keys": "E",
+              "Modifier": "Shift, Windows"
+            }
+          ],
+          "Platform": "MacOs"
+        }
+      ]
+    },
+    {
+      "$Hotkey": "v1",
+      "Combo": [
+        {
+          "$HotkeyCombo": "v1",
+          "Keys": "T",
+          "Modifier": "Alt"
+        }
+      ],
+      "Description": "Internal dev - Test the active layout",
+      "IsListed": false,
+      "Localisation": "",
+      "Name": "Test Layout"
+    },
+    {
+      "$Hotkey": "v1",
+      "Combo": [
+        {
+          "$HotkeyCombo": "v1",
+          "Keys": "T",
+          "Modifier": "Shift, Alt"
+        }
+      ],
+      "Description": "Internal dev - Remove the active test layout",
+      "IsListed": false,
+      "Localisation": "",
+      "Name": "Remove Test Layout"
+    },
+    {
+      "$Hotkey": "v1",
+      "Combo": [
+        {
+          "$HotkeyCombo": "v1",
+          "Keys": "S",
+          "Modifier": "Alt"
+        }
+      ],
+      "Description": "Internal dev - Save the active style",
+      "IsListed": false,
+      "Localisation": "",
+      "Name": "Save Style"
+    },
+    {
+      "$Hotkey": "v1",
+      "Combo": [
+        {
+          "$HotkeyCombo": "v1",
+          "Keys": "S",
+          "Modifier": "Shift, Alt"
+        }
+      ],
+      "Description": "Internal dev - Save all selected styles",
+      "IsListed": false,
+      "Localisation": "",
+      "Name": "Save All Styles"
+    },
+    {
+      "$Hotkey": "v1",
+      "Combo": [
+        {
+          "$HotkeyCombo": "v1",
+          "Keys": "I",
+          "Modifier": "Control, Shift"
+        }
+      ],
+      "Description": "Internal dev - Reload all images from disk",
+      "IsListed": false,
+      "Localisation": "",
+      "Name": "Reload Images"
+    }
+  ],
+  "Source": "Dialog Editor"
+}

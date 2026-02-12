@@ -1,0 +1,34 @@
+{
+  "name": "HelpPlugins",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "HelpPlugins",
+      "localised_name": "HelpPlugins_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "HelpPlugins",
+          "version": "1.0",
+          "path": "HelpPlugins.dll",
+          "checksum": "FFGn777gFKOqKOPnHy7opGpoHF/qX4gsMyYwq1jKSIg="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        }
+      ]
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "ToYvF289xk6k\u002BE9ur5ooO0Gh1UlNQCW4CeewClJmggr2dxPcJuEw3JGExgoCwLHR4oWDZhRSuz/ihhaLjPIbTdm8ngFBovasjBYUh6gDVdKytBPmIdsjLkZ3/0eph\u002BEp4fX7Q2N68kkVyYu0ixOn/CGf7mhKu/aRsWhHsUouV44=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

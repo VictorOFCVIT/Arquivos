@@ -1,0 +1,66 @@
+{
+  "name": "Build",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "BuildHotkeys",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "hotkey",
+      "plugin_data": {
+        "files": [
+          "./Hotkeys/BuildHotkeys.json"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    },
+    {
+      "plugin_name": "Build",
+      "localised_name": "build_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "Build",
+          "version": "1.0",
+          "path": "Build.dll",
+          "checksum": "IMXnaJXRIBvI9ZdlqtNnrpmNchyQE7MS9lTwp9ghV5g="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        },
+        {
+          "dependency_name": "PackageManager",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "BuildGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "skins": [
+          "BuildGUI/Skins/Dark"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "QBcrV04Lby\u002BJ1kZqZetVK3SSd/C3fXLR80xQ5qGwB2sFMIXb\u002BMtwdfhSoN9JgFgUI8h5hSiNhGXyHnl8EeeQDsAlvft1P98rDiG9V7ovapuSOssJOXVNw78tXUMNP\u002ByYHrUTKmcCVdKrQ0TGeuQny6m9VtuXX0BIy4DnXrMe53Y=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

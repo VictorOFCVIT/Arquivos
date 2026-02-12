@@ -1,0 +1,48 @@
+{
+  "name": "OutputWindow",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "OutputWindow",
+      "localised_name": "OutputWindow_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "OutputWindow",
+          "version": "1.0",
+          "path": "OutputWindow.dll",
+          "checksum": "sr1exTNJPX7QD4iUkqwlAR02QBOANMKWN9WF4DfkpEk="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "OutputWindowGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "skins": [
+          "OutputWindowGUI/Skins/Dark"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "D9HaDkMwOLC4gEZAt0F2iqKomGIwPsVPveRJ9SsR0Cw9Tz579PjRp4GpxS9I7qJfs9u/k1CIFqHkn\u002B7rtatqZpNPsBO5dXMImSM6fyWEbS3rSGJGZ6oxrpighm0E1pfLD5AJR58lIIcc/rXKjPLXQ\u002BD9KLjHcz4kOFCTo/5Z2u4=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

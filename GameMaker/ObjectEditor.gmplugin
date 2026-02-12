@@ -1,0 +1,80 @@
+{
+  "name": "ObjectEditor",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "ObjectEditor",
+      "localised_name": "object_editor_name",
+      "plugin_version": "1.0",
+      "type": "Resource Editor",
+      "plugin_data": {
+        "Editable": [
+          {
+            "ResourceType": "GMObject",
+            "MinVersion": "2.0",
+            "MaxVersion": "0.0"
+          }
+        ]
+      },
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "ObjectEditor",
+          "version": "1.0",
+          "path": "ObjectEditor.dll",
+          "checksum": "E/AAeuPO5DY1p7DfagmMFbfvoX8n1qeIaBMYEcMQP6g="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        },
+        {
+          "dependency_name": "SequenceEditingHotkeys",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "ObjectEditorGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "Skins": [
+          "ObjectEditorGUI/Skins/Dark",
+          "ObjectEditorGUI/Skins/Light"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": [
+        {
+          "dependency_name": "CommonUI",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "ObjectEditorHotkeys",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "hotkey",
+      "plugin_data": {
+        "files": [
+          "Hotkeys/ObjectEditorHotkeys.json"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "u7n1Amixl2PeFnsXrL3lphzoCi8x5SZShGEGIiRraSHqK4v2dyiihEvFFdmjZS4gL51fd9XYF4hUOlI8k1QZsUdUlcPFRTIpOtp429w/tT9\u002BKNfRlriLjVnhho8iJLC3upUzwvP51loSo5kB34efQeBvjWvR9hS66e96hGNs9Is=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

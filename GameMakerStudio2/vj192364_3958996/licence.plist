@@ -1,0 +1,51 @@
+<plist version="1.0">
+<dict>
+	<key>Answer</key>
+	<string>1504948605_A1D740FD477BE352FB3C7D5866AF93F6</string>
+	<key>ExpiryDate</key>
+	<string>2026-03-11T23:59:59Z</string>
+	<key>Features</key>
+	<array>
+		<string>beta</string>
+		<string>android</string>
+		<string>ios</string>
+		<string>HTML5</string>
+		<string>Linux</string>
+		<string>Mac</string>
+		<string>Windows</string>
+		<string>android.build_module</string>
+		<string>HTML5.build_module</string>
+		<string>ios.build_module</string>
+		<string>Linux.build_module</string>
+		<string>Mac.build_module</string>
+		<string>Windows.build_module</string>
+		<string>tvos</string>
+		<string>tvos.build_module</string>
+		<string>ci_build</string>
+		<string>operagx</string>
+		<string>operagx.build_module</string>
+		<string>ff_e_filt+fx</string>
+	</array>
+	<key>IssueDate</key>
+	<string>2026-02-09T19:42:12Z</string>
+	<key>LicenceType</key>
+	<string>Personal</string>
+	<key>Licensee</key>
+	<dict>
+		<key>Email</key>
+		<string>vj192364@gmail.com</string>
+		<key>Id</key>
+		<string>bdb80cfd-cd0f-4655-a36a-ffab7c986fc7</string>
+		<key>Number</key>
+		<integer>3958996</integer>
+	</dict>
+	<key>Product</key>
+	<string>GameMaker Studio 2</string>
+	<key>Signature</key>
+	<data>
+	zdjWhE2YjHq+kNWkrZjwClVVgr1//6n4M3OEy9KV9h+noa3F3x/byKnWElJgB+oHEDN9
+	W4cZXTg0J2FlEjrkfeaY4NHTIn6iBMeUTkQX3AAjzqKxqrqTuYGL3pu5nJT71yBu4vkh
+	I8Um9nK8zCkVn42CY2UkKmMMeluJvRFfHBo=
+	</data>
+</dict>
+</plist>

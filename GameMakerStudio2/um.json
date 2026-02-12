@@ -1,0 +1,21 @@
+{
+    "deviceID": "A1D740FD477BE352FB3C7D5866AF93F6",
+    "rocinante": "A1D740FD477BE352FB3C7D5866AF93F6",
+    "verboseLog": "0",
+    "anonID": "",
+    "accessToken": "eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzA2NzMzMzEsImlzcyI6IkdhbWVNYWtlci5pbyIsImlhdCI6MTc3MDY2NjEzMSwiYXVkIjoiMFZOcEM2WGlaOFdycTdra05yajFSbDd2MU4tVE9qZk9VMEt5bm9PZWwzOCIsImp0aSI6IjAwYzRkMTA0LWMyODAtNDk0NS04NmU0LTI0M2M4MzAyMDVjMyIsInN1YiI6ImJkYjgwY2ZkLWNkMGYtNDY1NS1hMzZhLWZmYWI3Yzk4NmZjNyIsInNlYXQiOmZhbHNlfQ.pnrEG4kGf4N1b2ASJv3oGimI23VSDCBXBSRrp9NjeAg",
+    "refreshToken": "VVle_qaNsjIP1FDohKVoUyb8MPgQt5mZ55cIpFqCzVY",
+    "userID": "3958996",
+    "seatType": "user",
+    "staff": "False",
+    "useOperaSSO": "True",
+    "SSO_userAccess": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI2ODAxNTUzMDIiLCJjaWQiOiJ5b3lvZ2FtZXMiLCJ2ZXIiOiIyIiwiaWF0IjoxNzY3ODI1MTM2LCJqdGkiOiI1MmZHYXlGT3BZMTc2NzgyNTEzNiIsImV4cCI6MTc2NzgyODczNn0.vXKoD-fW8vmDpazK3qRR1ctyV180pbSL5CamV8MNY2s",
+    "SSO_userRefresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI2ODAxNTUzMDIiLCJjaWQiOiJ5b3lvZ2FtZXMiLCJ2ZXIiOiIyIiwiaWF0IjoxNzY3ODI1MTM2LCJqdGkiOiJYdm9nZ2tGVU9TMTc2NzgyNTEzNiJ9.7d-5z9tjeRU6DFV72FNSl2QeCTsrPhgc2XbkDORObV8",
+    "SSO_userEmail": "vj192364@gmail.com",
+    "login": "vj192364@gmail.com",
+    "username": "The Master Of The Universe",
+    "starFlyer": "1504948605",
+    "lerxst": "507",
+    "dirk": "8",
+    "pratt": "1EBBEBCE8"
+}

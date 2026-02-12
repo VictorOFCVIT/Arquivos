@@ -1,0 +1,38 @@
+{
+  "name": "SourceControlStatus",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "SourceControlStatus",
+      "localised_name": "source_control_status_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "SourceControlStatus",
+          "version": "1.0",
+          "path": "SourceControlStatus.dll",
+          "checksum": "MIST75o5Viqr\u002BGgtB/w0ENecipJQi98bd0jCQBDsd14="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonUI",
+          "version": "^1.0"
+        },
+        {
+          "dependency_name": "SourceControlGit",
+          "version": "^1.0"
+        }
+      ]
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "Q8sRFfpzexoxdzTU01vTV6Hicw42sRxJEjd7Q9fnEvGGHt\u002BA8\u002BhpJs94onmwQ6ZQHGgqMYuvUOcpYCGOpZGrcOBp600f27mCHJhsDn1I2iOaBFNaO9py\u002B2mDRjfzAG9isC1mE6U6kVI/jz6NKQkeOUEUL1F8wZFCeaR38A7u\u002BLw=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "MissingPrefabHandler",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "MissingPrefabHandler",
+      "localised_name": null,
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "MissingPrefabHandler",
+          "version": "1.0",
+          "path": "MissingPrefabHandler.dll",
+          "checksum": "HPT3cSPsHfKLRsg9OGm4LdUNe\u002BD9BDnZwZwrSOt51vU="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "PackageManager",
+          "version": "^1.0"
+        },
+        {
+          "dependency_name": "PackageManagerUI",
+          "version": "^1.0"
+        }
+      ]
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "MMNA9ZOy0c9YSCv4EXQG7T9xIPDMGyaOESHYyZqFDldPW5ZDlC7xpH6GSjAcgDE1GXbKAox0WTJEUG1Z0miTYkT7TwmjJjd2SVuDEca0ojb4L4egAF8/dh2yURiAniI8FVxObS1PuLd3uRcY5wX\u002BgQxuZJHXIS3gFupwLAiq2Po=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

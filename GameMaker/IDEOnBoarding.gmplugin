@@ -1,0 +1,48 @@
+{
+  "name": "IDEOnBoarding",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "IDEOnBoardingGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "skins": [
+          "IDEOnBoardingGUI/Skins/Dark"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    },
+    {
+      "plugin_name": "IDEOnBoarding",
+      "localised_name": "IDEOnBoarding_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "IDEOnBoarding",
+          "version": "1.0",
+          "path": "IDEOnBoarding.dll",
+          "checksum": "Vb80RABGZ/d5Od3jBRV\u002BgYs0g7SUQhHFW/Y44\u002BbyyWk="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        }
+      ]
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "V1sUs7wWKcqVkRqkyUqCr796wpHG0BuakPms/uy\u002BUoLQbRg9LgFztqvis335hUVenLPLunVOe0XIdtk3SBXqY3U5ubPrnvNNady6kQomrtQQy0jJ6oNRDkIVvkNhpBsiKhQANutK4Pu7nJI4yebdM4k5zHKqC5dms1o0V4stmno=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

@@ -1,0 +1,49 @@
+{
+  "name": "AudioTextureGroups",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "AudioTextureGroups",
+      "localised_name": "AudioTextureGroups_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "AudioTextureGroups",
+          "version": "1.0",
+          "path": "AudioTextureGroups.dll",
+          "checksum": "bdY7yINjOOenQHBkblFV1Dzn00YxOo9WUZDtR9BBvHU="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "AudioTextureGroupsGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "skins": [
+          "AudioTextureGroupsGUI/Skins/Dark",
+          "AudioTextureGroupsGUI/Skins/Light"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "GR1wZDXDeZFX\u002BF0qmNfU/3Qjib1I0mtSvAWsVY3a/\u002BSwfjt7pnoEDGXb\u002BWdo\u002BwD7vEfp8zXyi70lGGOZgMdaZV0QqLqrXdZLseqHODlE5DeY7o\u002B39uO302Df1kguAdMOdye30abpLlD/z5dR6WyTtov4OXm\u002B1WIHNRxRY9m9oZY=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

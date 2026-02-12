@@ -1,0 +1,49 @@
+{
+  "name": "StartScreen",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "StartScreen",
+      "localised_name": "start_screen_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "StartScreen",
+          "version": "1.0",
+          "path": "StartScreen.dll",
+          "checksum": "9QpyxnsvdIbpAWrH35X6ja43feXgAnc53496Z/ci2dY="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "StartScreenGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "skins": [
+          "StartScreenGUI/Skins/Dark",
+          "StartScreenGUI/Skins/Light"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "IzhScDwnxr4Hjhs6LHpFuQSLTE3XTH\u002BNjeZEpsvQaVdToJdeecDi6CHw4sNOAbVSntCzkEaw2J3TgRYbLvXB1Lg5jyuydqQc3Xhk/fzsXtskqx47O777DjwIDmI4FEnUNAp0AeCcTieZBmK030mpPkWDDU2dP29myz6lYPgS0C0=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

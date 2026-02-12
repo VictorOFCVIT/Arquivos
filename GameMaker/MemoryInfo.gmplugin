@@ -1,0 +1,48 @@
+{
+  "name": "MemoryInfo",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "MemoryInfoHotkeys",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "hotkey",
+      "plugin_data": {
+        "files": [
+          "./Hotkeys/MemoryInfoHotkeys.json"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    },
+    {
+      "plugin_name": "MemoryInfo",
+      "localised_name": "MemoryInfo_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "MemoryInfo",
+          "version": "1.0",
+          "path": "MemoryInfo.dll",
+          "checksum": "pmJgFJh/e\u002BYOpoJfTo54WNsuQFrdftU47W4Ijl5aC7Q="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        }
+      ]
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "lIqOdKbAHiNOeQ2/5Yh7Pdp1xsr\u002B7GnqIuTrYRhuusRbgsaGeRJzBfKQISb62/dX6On49JSKL4D6s6TXGcXm3PQqpYljYouF8F4WPlfrs57GrGvySc6ZKoYtgQPg0gqjGeOkKWVXIW0ZRv04K6n4OXAwI4vJBznn7E/5xD4NMPM=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

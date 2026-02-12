@@ -1,0 +1,52 @@
+{
+  "name": "ExtensionsEditor",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "ExtensionsEditor",
+      "localised_name": "ExtensionsEditor_name",
+      "plugin_version": "1.0",
+      "type": "Resource Editor",
+      "plugin_data": {
+        "Editable": [
+          {
+            "ResourceType": "GMExtension",
+            "MinVersion": "2.0",
+            "MaxVersion": "0.0"
+          }
+        ]
+      },
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "ExtensionsEditor",
+          "version": "1.0",
+          "path": "ExtensionsEditor.dll",
+          "checksum": "We70oJ0W2qvVELT0wPAe\u002B9\u002BAg5lZVaD2y3eZTInFNCE="
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "plugin_name": "ExtensionsEditorGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "skins": [
+          "ExtensionsEditorGUI/Skins/Dark",
+          "ExtensionsEditorGUI/Skins/Light"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "k\u002BSfUQCTskVxQOpqgIczJtMk7TEOAvIgVyN/5ZqZl\u002Ba0nD0qQ9OgnG\u002BewJhRnNOGODfnouNom3golsQfP\u002BE7sQlgwFxnCco6ldAqT4P/Wk92RM6PFlnztXs8xXtyeEoQK9YNhU5aJ\u002BPv3E3RLygkq4ebwqgQnzQkrWZl0D9bhVQ=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

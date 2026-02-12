@@ -1,0 +1,34 @@
+{
+  "name": "LineNumberManager",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "LineNumberManager",
+      "localised_name": "LineNumberManager_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "LineNumberManager",
+          "version": "1.0",
+          "path": "LineNumberManager.dll",
+          "checksum": "7Rops/cxWUmp6WUj\u002BvpK4N0IF3QL9uTDlpvXwhOVH7A="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        }
+      ]
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "nOx0ypBfk3r1k01GrB81rh1oBeCdoDJ0DY4FrZIort4YFaeJPAEwVGqo\u002B1rU54SYV1rOSr7dEcS9oQwAPpnBV3xePyeW8/wyrX8rh8q\u002BUTkTFGtyvkIjIhi9CovkGGfRssYJGef2PbcmUyGraKlWOSoiFsuYZb1mtLgpTkGOmoE=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

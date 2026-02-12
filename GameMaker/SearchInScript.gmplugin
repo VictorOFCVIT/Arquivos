@@ -1,0 +1,48 @@
+{
+  "name": "SearchInScript",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "SearchInScript",
+      "localised_name": "SearchInScript_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "SearchInScript",
+          "version": "1.0",
+          "path": "SearchInScript.dll",
+          "checksum": "tX9C4ietdHshbXclc6Ozo/OhxH4VywMyThwvg4/phn4="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "SearchInScriptGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "skins": [
+          "SearchInScriptGUI/Skins/Dark"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "aBngDre0J3Jm2JMm79z5dNBvAXkSuZ6Xbt8ekeFs\u002BETUdcPgaZJzrz0vU/on/fE9BePyE6eNmvz8t1fqyP9vZNgWqwL0g\u002B5v943vsPXj45xqZ3QQ2GM0qbyvqZ0hfimMoMMLxZ4ipUFVjstQFfTFKUmuFTnqMyFMIdb1s4qqRMM=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

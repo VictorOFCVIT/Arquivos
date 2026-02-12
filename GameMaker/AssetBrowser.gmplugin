@@ -1,0 +1,63 @@
+{
+  "name": "AssetBrowser",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "AssetBrowser",
+      "localised_name": "asset_browser_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "AssetBrowser",
+          "version": "1.0",
+          "path": "AssetBrowser.dll",
+          "checksum": "I/C\u002BkL7ARuzNgED/3/r3bSe8Jp2rOQC3bGz9HsX4DSk="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonUI",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "AssetBrowserGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "skins": [
+          "AssetBrowserGUI/Skins/Dark",
+          "AssetBrowserGUI/Skins/Light"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    },
+    {
+      "plugin_name": "AssetBrowserHotkeys",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "hotkey",
+      "plugin_data": {
+        "files": [
+          "Hotkeys/AssetBrowserHotkeys.json"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "qT3b/ZhUK0o\u002BkcjwnDQdyxb7bD9skAWmM5ozzbD1xTWD2DD0aLicMWHEIzbbuXC7PyCyomyc8Gmh4\u002BUf9m4LBFi/CO3qCPyS6faxTrKTwrWrE3yXqLDlrQZ5hXK8sbrl2fZP2v\u002Bwkxcf/eSCne4SqcmHlSc5NkhjKifDeJZzGUc=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

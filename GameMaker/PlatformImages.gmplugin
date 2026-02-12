@@ -1,0 +1,48 @@
+{
+  "name": "PlatformImages",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "PlatformImages",
+      "localised_name": "PlatformImages_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "PlatformImages",
+          "version": "1.0",
+          "path": "PlatformImages.dll",
+          "checksum": "2nDebCSB4op6jicCPe8d\u002BsttnPLUkN\u002BiPF7VkJTV9Pg="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "PlatformImagesGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "skins": [
+          "PlatformImagesGUI/Skins/Dark"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "eIZkqB/av4vPCGwofjYbnYzbab2/hX7Rqp5b\u002BUpE0sfdpHXR346Bl9pnlHqX1Uktcd6BSY\u002BaQLP8LtVDvEqddt\u002BPfkhxDV0XxRZVT1G55J\u002B0CLo47R20EO2JiNDZnA71UYuKINXjMg6ESokcDEjhUemjJkK3pA/xXYxsS4xLxUQ=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "SystemAndResourceEditorPluginLoader",
+  "bundle_version": "1.0",
+  "bundle_description": "",
+  "required": false,
+  "feature_flag": "",
+  "plugins": [
+    {
+      "plugin_name": "SystemAndResourceEditorPluginLoader",
+      "localised_name": null,
+      "plugin_version": "1.0",
+      "type": "loader",
+      "plugin_data": {
+        "supported_types": [
+          "system",
+          "resource editor"
+        ]
+      },
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "SystemAndResourceEditorPluginLoader",
+          "version": "1.0",
+          "path": "SystemAndResourceEditorPluginLoader.dll",
+          "checksum": "gc2d/8R712JD/SX3MjUnifqCkE4joQa6jwd/DJIYP4U="
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "VKdHaxWSZ7cryNQUraUGxkb09h7thp6EoL0lCbC0EwkTEG\u002Bn1Q25f8XOVgGsrrW96eUrSXWsSKb60lQBq6C8DLrKR9L9hqbG1jERrnTj8bOF0mzR/0JrfF/OPw31mEvslljcNS1OA2Frp2wr5g87EDnzX1i57ExQ5yjPgbepKIg=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

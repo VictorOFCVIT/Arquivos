@@ -1,0 +1,26 @@
+{
+  "name": "GMLVisualLibs",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "GMLVisualLibs",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gmlvisuallib",
+      "plugin_data": {
+        "Libs": [
+          "GMLVisualLibs"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "ZBo5K26OT/x1vzyAY\u002BLyheGLRYlD/VV9kso3pnuEaQ9vkEibNtePTn8UFOnj1mSNRvYSIaPyIAVSk7l4UCLjGy\u002BqYlzKXZWSHRVlAgUmBuTwHJ0AD7yjTibKkyskArtfbGOwfvZWvYA9Qz1d3YrkZz/EMrL5LYEgvpeRD28XXws=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

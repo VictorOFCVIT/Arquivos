@@ -1,0 +1,34 @@
+{
+  "name": "FunctionArgsChecker",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "FunctionArgsChecker",
+      "localised_name": "FunctionArgsChecker_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "FunctionArgsChecker",
+          "version": "1.0",
+          "path": "FunctionArgsChecker.dll",
+          "checksum": "uN3KSmmgn6RlYa688Qwtuf1qfGmNEnnDO9yTEb9xjW8="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        }
+      ]
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "xCONLPU\u002BYavCQu7P45HrHDG2cF2CbkBRrxDhDW4h5VV75nmOTeDXZVJZTG/uqy\u002BMIlSlDk3O/XRgbuY/I19f68VD2\u002BLUSjACnP6CVrWJSHeyCB7QaVohAnuv0uSbETKlS5Io7JjvxmwveqmKiKLdeR3tfCLzYaGIWLLyfOPBQM0=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

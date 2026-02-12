@@ -1,0 +1,74 @@
+{
+  "name": "PackageManagerUI",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "PackageManagerUIHotkeys",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "hotkey",
+      "plugin_data": {
+        "files": [
+          "Hotkeys/PackageManagerUIHotkeys.json"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    },
+    {
+      "plugin_name": "PackageManagerUI",
+      "localised_name": "package_manager_ui_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "PackageManagerUI",
+          "version": "1.0",
+          "path": "PackageManagerUI.dll",
+          "checksum": "La2hWoV9jE4yEpSuEm8mW2FAifr66jO/i/kw4tqMeBQ="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "PackageManager",
+          "version": "^1.0"
+        },
+        {
+          "dependency_name": "PluginSelector",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "PackageNotifier",
+      "localised_name": "package_notifier_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "PackageManagerUI",
+          "version": "1.0",
+          "path": "PackageManagerUI.dll",
+          "checksum": "La2hWoV9jE4yEpSuEm8mW2FAifr66jO/i/kw4tqMeBQ="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "PackageManager",
+          "version": "^1.0"
+        }
+      ]
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "DENjEBep4\u002B5M5f5y0mhBuxsTaMbT0XPuFnGD3ajOiFYTWfF\u002B4KasbHDqJBMg3sh\u002BLwCQ7q6M9hxKhOR83guFWekFdBhIQc8RbSW5QP0q1W7PZxcTTI3TKl4xxH\u002BNu4yNYuaZm6Tbm2djgOuLeLIYCsQPO0N18rqKCMn7ROuCUOs=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

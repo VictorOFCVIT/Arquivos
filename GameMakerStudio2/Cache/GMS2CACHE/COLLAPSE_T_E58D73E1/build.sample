@@ -1,0 +1,18 @@
+{
+    "times": [
+        {
+            "Key": "WindowsVM",
+            "Value": [
+                "PT3.3227659S",
+                "PT1.0652997S"
+            ]
+        },
+        {
+            "Key": "TestVM",
+            "Value": [
+                "PT1.1333403S",
+                "PT0.925979S"
+            ]
+        }
+    ]
+}

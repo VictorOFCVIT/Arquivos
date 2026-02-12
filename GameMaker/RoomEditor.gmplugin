@@ -1,0 +1,84 @@
+{
+  "name": "RoomEditor",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "RoomEditor",
+      "localised_name": "room_editor_name",
+      "plugin_version": "1.0",
+      "type": "Resource Editor",
+      "plugin_data": {
+        "Editable": [
+          {
+            "ResourceType": "GMRoom",
+            "MinVersion": "2.0",
+            "MaxVersion": "0.0"
+          }
+        ]
+      },
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "RoomEditor",
+          "version": "1.0",
+          "path": "RoomEditor.dll",
+          "checksum": "fo5OnkzNbndYWUsLsHkg\u002B\u002B52gSVnAYNEhXNgkjd5Jwg="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        },
+        {
+          "dependency_name": "PathEditingHotkeys",
+          "version": "^1.0"
+        },
+        {
+          "dependency_name": "SequenceEditingHotkeys",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "RoomEditorGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "Skins": [
+          "RoomEditorGUI/Skins/Dark",
+          "RoomEditorGUI/Skins/Light"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": [
+        {
+          "dependency_name": "CommonUI",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "RoomEditorHotkeys",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "hotkey",
+      "plugin_data": {
+        "files": [
+          "Hotkeys/RoomEditorHotkeys.json"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "E\u002BGESRf7gvH20tpFxODakiurRzPTxFuImLPyOvlFxphrgf7LUgQF0TOlvzEDuOCrc7/TatMztHctBaZmOCC8R3Q3KAS4qi8oTHTzEIZ60CYLXiB6JQqjXgXQhsnComb2NVo1Biuv0\u002BUvqByhO\u002BVMp9aCbK7KkKGJ8Vp2Y5jTIeo=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

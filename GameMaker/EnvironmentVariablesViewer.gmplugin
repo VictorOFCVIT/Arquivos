@@ -1,0 +1,48 @@
+{
+  "name": "EnvironmentVariablesViewer",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "EnvironmentVariablesViewerGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "skins": [
+          "EnvironmentVariablesViewerGUI/Skins/Dark"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    },
+    {
+      "plugin_name": "EnvironmentVariablesViewer",
+      "localised_name": "EnvironmentVariablesViewer_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "EnvironmentVariablesViewer",
+          "version": "1.0",
+          "path": "EnvironmentVariablesViewer.dll",
+          "checksum": "6oUgAMEhsDRVq8WKTigUbZzBWwhMwwQgvgRLu7RXuWs="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        }
+      ]
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "ydXeonUUJixa5nFoCX66qbV6xK9jEGRxUAh9HRhpaXuzDNlCXYhmW0I9K\u002BBPtGaphyWZHcR\u002BQwi2aSPYUbmP\u002BS4OPGEy4tf9iPIfh0ccHJjFC0aR5nFkOYGA89Cs6lTP8gtI0cvXTb9ZJhBGH56rTpCf6HuF4Ox2te4NkJqjLeM=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

@@ -1,0 +1,65 @@
+{
+  "name": "IncludedFilesEditor",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "IncludedFilesHotkeys",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "hotkey",
+      "plugin_data": {
+        "files": [
+          "./Hotkeys/IncludedFilesHotkeys.json"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    },
+    {
+      "plugin_name": "IncludedFilesEditor",
+      "localised_name": "IncludedFilesEditor_name",
+      "plugin_version": "1.0",
+      "type": "Resource Editor",
+      "plugin_data": {
+        "Editable": [
+          {
+            "ResourceType": "GMResource",
+            "MinVersion": "2.0",
+            "MaxVersion": "0.0"
+          }
+        ]
+      },
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "IncludedFilesEditor",
+          "version": "1.0",
+          "path": "IncludedFilesEditor.dll",
+          "checksum": "A7FO3m/FTX1ujyjB6mqxNWylL1dnojeqdHqD02XaX2w="
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "plugin_name": "IncludedFilesEditorGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "skins": [
+          "IncludedFilesEditorGUI/Skins/Dark"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "FGMEK82nVXlGeieGfLP3Yqfan1pm1MthcSQkL2V9tSxUUV0oPa4W\u002Bnw1O1niXtKJAxahtszzazZAH3hWEJF5uPeUbAgvBQl0Y\u002BoULu/JcIKFbYB3Kp4Y\u002BuPSEU5VgEGQmDUHnx4g5blx1vS5iDrq42y0D107QUbbt7GCbbVzxaQ=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

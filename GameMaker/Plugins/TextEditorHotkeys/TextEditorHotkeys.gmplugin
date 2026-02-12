@@ -1,0 +1,26 @@
+{
+  "name": "TextEditorHotkeys",
+  "bundle_version": "1.0.0",
+  "bundle_description": "Text editor hotkeys",
+  "required": false,
+  "feature_flag": "",
+  "plugins": [
+    {
+      "plugin_name": "TextEditorHotkeys",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "hotkey",
+      "plugin_data": {
+        "files": [
+          "TextEditorHotkeys.json"
+        ]
+      },
+      "description": "Text editor hotkeys",
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "XBFr4/uWzmSYg4yBFIK4lqQtAh0C3BRIXBoZcZPKAIXvZKoFDAF4N8OFlcjfYJFrzPkcMMdQz18X4vFmKF2cRuXbxmQ8c1dmsIrnxQnYu4sAJvJesTPUSAVUzsVAKSUOBipKjKjURtP02vjZgpJfOwNvwNTEembIs7lOfjKZWDw=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

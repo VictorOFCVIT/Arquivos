@@ -1,0 +1,29 @@
+{
+  "name": "ShaderEditor",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "ShaderEditor",
+      "localised_name": "shader_editor_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "ShaderEditor",
+          "version": "1.0",
+          "path": "ShaderEditor.dll",
+          "checksum": "ny1yGpcvgKtnSqy7\u002BnQK0b29GPHeYIOipGCcqVss84I="
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "g4dLhP4NFpnvtDn5YVAn7CtIicK5tjvB5FLqIk3yzprjg584Hzb5lYgca/PZOGsZ9MEAqhteu98B4EChX71EWjY23QOdVIVvjPdQyNSy1cJMANtjrls34kVVlYSsXDusw6BNd45D1gundQ4HuCXHe16jxDsNMrryiH2\u002BsNX3rCc=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

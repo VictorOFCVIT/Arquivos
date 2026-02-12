@@ -1,0 +1,29 @@
+{
+  "name": "Audio",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "Audio",
+      "localised_name": "Audio_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "Audio",
+          "version": "1.0",
+          "path": "Audio.dll",
+          "checksum": "030GJk2CgRoZblZQJX49uA8I2UqjwoeHmGAyaNNJC0U="
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "FhvsEGEBJuy9GoqsSDLfwpTKxa2/RTwiXi5cyWfVuVvlUcVEfBR3wsVQzR9Wb0LnOiEgHiy3X0bcnP308ViG7YAHyp206taDW65\u002BRAyw5IzySZCiODOLCcszLVLihkKs9QGFsoyla5ZRDqLQOLIu2M0sY2oh1erMkWfZZYCNMdw=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

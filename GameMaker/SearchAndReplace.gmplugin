@@ -1,0 +1,62 @@
+{
+  "name": "SearchAndReplace",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "SearchAndReplaceHotkeys",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "hotkey",
+      "plugin_data": {
+        "files": [
+          "./Hotkeys/SearchAndReplaceHotkeys.json"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    },
+    {
+      "plugin_name": "SearchAndReplace",
+      "localised_name": "SearchAndReplace_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "SearchAndReplace",
+          "version": "1.0",
+          "path": "SearchAndReplace.dll",
+          "checksum": "ZVNZ38Rf24pLAb34QtF\u002B5ckVuLkjiP3cf4RCDlCp9Rc="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "SearchAndReplaceGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "skins": [
+          "SearchAndReplaceGUI/Skins/Dark"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "pMamOx\u002BVwhnaP7C1ZH6wLwCaLPFFPXD77Dak\u002Bp0CLdf4\u002B7FNxe9FqG1OhlBCenc1AkxNOwHofLyrz7mxXZj9RiFxxyJ1nKWejLd0dTa6XEZ3s\u002Ba9GryZPi7iug0CnsXRxzyZcyaMuGHc\u002Bejl6Lnu3gLYQSRQ1uUY4zlI4OnuXjA=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

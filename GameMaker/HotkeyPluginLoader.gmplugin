@@ -1,0 +1,33 @@
+{
+  "name": "HotkeyPluginLoader",
+  "bundle_version": "1.0.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "HotkeyPluginLoader",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "loader",
+      "plugin_data": {
+        "supported_types": [
+          "hotkey"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [
+        {
+          "assembly_name": "HotkeyPluginLoader",
+          "version": "1.0.0",
+          "path": "HotkeyPluginLoader.dll",
+          "checksum": "y40KRY5una2ZD5552E922vhnGOBbHCAbL6twl9ikVmo="
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "G4k6iZ3gF2SNlTONi06/J\u002BtvU8QbpsalBvaF79RHAL3lxmzvEAbjV\u002BAfISp7ExfzvzP6AvXVWuXz3ELSNbOedTEAbGwfT6VrbuKR1q0dwxIluBRAYtOyDf0PL9eQDDblL8/K8EfkWwFI234VxzDADYdU2Ns5vAGv/7uordpPkSU=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

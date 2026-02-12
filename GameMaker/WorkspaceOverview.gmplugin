@@ -1,0 +1,48 @@
+{
+  "name": "WorkspaceOverview",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "WorkspaceOverviewHotkeys",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "hotkey",
+      "plugin_data": {
+        "files": [
+          "./Hotkeys/WorkspaceOverviewHotkeys.json"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    },
+    {
+      "plugin_name": "WorkspaceOverview",
+      "localised_name": "WorkspaceOverview_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "WorkspaceOverview",
+          "version": "1.0",
+          "path": "WorkspaceOverview.dll",
+          "checksum": "l/rm9jtY6Y26KFb/udaJFF\u002Bp5lNdXdhzIm6ESRld1cY="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        }
+      ]
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "Rs8Qq3vd8gwevDsHtqgexdWNlfG8s4vxX7l6oSUS/6yUWTAY\u002BVliChdhwcD37t5kaRVuw6w1EuN4IFtv\u002BGg\u002BblIjaLiwZ4mNz5HNzFip3vr9InBHI0DGDRmtjSkxm0Zb1YOLJcvotjDhhkXMo6AboIEsZvDdVLB8oecHmnSWVa4=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

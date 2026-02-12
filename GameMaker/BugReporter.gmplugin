@@ -1,0 +1,48 @@
+{
+  "name": "BugReporter",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "BugReporter",
+      "localised_name": "bug_reporter_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "BugReporter",
+          "version": "1.0",
+          "path": "BugReporter.dll",
+          "checksum": "XbW8TG21BED6kcvFRenPxZSxmhKdphiF68IENyaScmM="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "BugReporterGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "skins": [
+          "BugReporterGUI/Skins/Dark"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "t7wOLqZOTvzVPBVaRGaAxvhp6c\u002BBm1rJ3L8hzauTGd06eXXw5nUS1sJ7FyI3MFUq6Hu6ayXMbkKMbS/5Kfhv1wkgx1nlX0LKXpTBFLbY\u002BSLWgtRkSHdWPnwnAUv9ijfnUVXscJ27CWXdRrAPncsYDlJRbdswqBEEO1\u002Bz/sfYlEA=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Debugger",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "Debugger",
+      "localised_name": "debugger_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "Debugger",
+          "version": "1.0",
+          "path": "Debugger.dll",
+          "checksum": "FrtKgDCAvf3Xybyy02UFEvFq7AylmLv/n7d5r0YewDc="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        },
+        {
+          "dependency_name": "BuildHotkeys",
+          "version": "^1.0"
+        },
+        {
+          "dependency_name": "CodeEditor2",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "DebuggerGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "skins": [
+          "DebuggerGUI/Skins/Dark",
+          "DebuggerGUI/Skins/Light"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    },
+    {
+      "plugin_name": "DebuggerHotkeys",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "hotkey",
+      "plugin_data": {
+        "files": [
+          "Hotkeys/DebuggerHotkeys.json"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "SGcQw/ToOmQyDV/Ri/gBYMxx0R5jMZw\u002By8pUVo2spr\u002B7aUU3pwgVMjM5uvkb183eIqEGPVjhIrk4h7rel50ydjz35vLK9Zf\u002B7tOxucIwzzRmD843/XjebjOeCZjcwpbjs9c/YoW0dL2rUltzxKvM34ZCnOrLAlIcrvQVzUY2N5I=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

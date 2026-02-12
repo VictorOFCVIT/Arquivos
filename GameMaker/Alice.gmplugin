@@ -1,0 +1,76 @@
+{
+  "name": "Alice",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "Alice",
+      "localised_name": "alice_name",
+      "plugin_version": "1.0",
+      "type": "Resource Editor",
+      "plugin_data": {
+        "Editable": [
+          {
+            "ResourceType": "GMSound",
+            "MinVersion": "2.0",
+            "MaxVersion": "0.0"
+          }
+        ]
+      },
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "Alice",
+          "version": "1.0",
+          "path": "Alice.dll",
+          "checksum": "N/OYTA4MqgV5DsliUf2DailbhqdtqVUb8K0iIzRq8WQ="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "SequenceEditingHotkeys",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "AliceGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "Skins": [
+          "AliceGUI/Skins/Dark",
+          "AliceGUI/Skins/Light"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": [
+        {
+          "dependency_name": "CommonUI",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "SequenceEditorHotkeys",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "hotkey",
+      "plugin_data": {
+        "files": [
+          "./Hotkeys/SequenceEditorHotkeys.json"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "VjyIKMZ1S8T\u002B4bYdKkQVRTDTr6MnyHIZeb/dL3YRS/cRY7qcZiw3Fp73Oho65scRPbzu7A7YyIRUn8vnykvZBPNEgr/GbOTaHdYH7Eve5ywhOnH9fhSO71Sk5Kay5f6W72vRthOLNHPWyquOc5rZllva3SO8O9vRSD8n9gUqBPA=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

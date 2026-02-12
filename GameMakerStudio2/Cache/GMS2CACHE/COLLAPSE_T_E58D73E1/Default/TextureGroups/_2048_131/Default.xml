@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureGroup>
+  <texture scale="1" mipsToGenerate="0" texwidth="128" texheight="256">default_0.bz2</texture>
+  <tpe x="2" y="2" tpage="default_0.bz2">spr_player_left_COLLAPSE THE WORLD BREATHES NULLVEIL_59728744-cb80-44bc-91b8-30eb1730f992.tpe</tpe>
+  <tpe x="2" y="40" tpage="default_0.bz2">spr_player_right_COLLAPSE THE WORLD BREATHES NULLVEIL_c9e1d999-1c88-471a-9afa-2e2420cd92f9.tpe</tpe>
+  <tpe x="2" y="78" tpage="default_0.bz2">spr_player_down_COLLAPSE THE WORLD BREATHES NULLVEIL_1ba136b8-46c5-4b46-b23d-2385fae5249c.tpe</tpe>
+  <tpe x="2" y="116" tpage="default_0.bz2">spr_player_down_COLLAPSE THE WORLD BREATHES NULLVEIL_4d9adbec-7424-49c0-b576-72728f81730e.tpe</tpe>
+  <tpe x="2" y="154" tpage="default_0.bz2">spr_player_up_COLLAPSE THE WORLD BREATHES NULLVEIL_1bdfd094-92c9-42a2-ba9d-722b9f48993f.tpe</tpe>
+  <tpe x="2" y="192" tpage="default_0.bz2">spr_player_up_COLLAPSE THE WORLD BREATHES NULLVEIL_d4407f4d-7ae9-409e-8c94-7464c3346096.tpe</tpe>
+  <tpe x="32" y="2" tpage="default_0.bz2">spr_player_down_COLLAPSE THE WORLD BREATHES NULLVEIL_692a83d4-f21b-4fe1-a5d3-5927d8dbcfc6.tpe</tpe>
+  <tpe x="32" y="2" tpage="default_0.bz2">spr_player_down_COLLAPSE THE WORLD BREATHES NULLVEIL_9c13f628-220b-4f3e-ae8c-0567ce28b80d.tpe</tpe>
+  <tpe x="32" y="38" tpage="default_0.bz2">spr_player_idle_COLLAPSE THE WORLD BREATHES NULLVEIL_4bb897f7-1a80-43b4-b1ef-1bacf747da65.tpe</tpe>
+  <tpe x="32" y="38" tpage="default_0.bz2">spr_player_idle_COLLAPSE THE WORLD BREATHES NULLVEIL_bd92b4d5-f341-46b1-8e96-6d56a484ce47.tpe</tpe>
+  <tpe x="60" y="2" tpage="default_0.bz2">spr_player_up_COLLAPSE THE WORLD BREATHES NULLVEIL_5a6d5ade-cd6e-4433-8975-4fdd4d5a185e.tpe</tpe>
+  <tpe x="60" y="2" tpage="default_0.bz2">spr_player_up_COLLAPSE THE WORLD BREATHES NULLVEIL_7f632bda-3b4f-4799-ac54-2cbadf9062ee.tpe</tpe>
+  <tpe x="88" y="2" tpage="default_0.bz2">spr_player_idle_COLLAPSE THE WORLD BREATHES NULLVEIL_0f0ec4d3-e986-4eca-b9a1-7a5ba01d7b17.tpe</tpe>
+  <tpe x="60" y="38" tpage="default_0.bz2">spr_player_idle_COLLAPSE THE WORLD BREATHES NULLVEIL_c574eb6f-cabf-4a25-812f-100cac463e73.tpe</tpe>
+  <tpe x="88" y="36" tpage="default_0.bz2">spr_player_left_COLLAPSE THE WORLD BREATHES NULLVEIL_a4233634-1724-4f85-8964-be73a2c24784.tpe</tpe>
+  <tpe x="60" y="72" tpage="default_0.bz2">spr_player_right_COLLAPSE THE WORLD BREATHES NULLVEIL_0f0fdfa4-7e57-457c-afd2-671473f5734b.tpe</tpe>
+  <tpe x="32" y="74" tpage="default_0.bz2">spr_player_left_COLLAPSE THE WORLD BREATHES NULLVEIL_329389a4-0a77-4c44-8456-f77e8812081e.tpe</tpe>
+  <tpe x="32" y="74" tpage="default_0.bz2">spr_player_left_COLLAPSE THE WORLD BREATHES NULLVEIL_72b92d4d-b6a2-46a0-b9d5-726fe3efce20.tpe</tpe>
+  <tpe x="84" y="74" tpage="default_0.bz2">spr_player_right_COLLAPSE THE WORLD BREATHES NULLVEIL_853761db-caa5-4584-a4d8-bccde4096ca9.tpe</tpe>
+  <tpe x="84" y="74" tpage="default_0.bz2">spr_player_right_COLLAPSE THE WORLD BREATHES NULLVEIL_d50903de-bc86-4e3a-ac95-fd190f78aaa1.tpe</tpe>
+  <tpe x="30" y="110" tpage="default_0.bz2">spr_cajado_amarelo_COLLAPSE THE WORLD BREATHES NULLVEIL_f2ca0675-d1cb-4715-9538-877a58f77fd1.tpe</tpe>
+  <tpe x="30" y="130" tpage="default_0.bz2">spr_cajado_azul_COLLAPSE THE WORLD BREATHES NULLVEIL_f2ca0675-d1cb-4715-9538-877a58f77fd1.tpe</tpe>
+  <tpe x="30" y="150" tpage="default_0.bz2">spr_cajado_vermelho_COLLAPSE THE WORLD BREATHES NULLVEIL_f2ca0675-d1cb-4715-9538-877a58f77fd1.tpe</tpe>
+  <tpe x="30" y="170" tpage="default_0.bz2">spr_BalaVermelha_COLLAPSE THE WORLD BREATHES NULLVEIL_703fb551-eaae-4572-bc35-57edf566cd9c.tpe</tpe>
+  <tpe x="50" y="170" tpage="default_0.bz2">spr_BalaVermelha_COLLAPSE THE WORLD BREATHES NULLVEIL_b818e3e5-194b-455d-95f9-4bdf11cb77b4.tpe</tpe>
+  <tpe x="30" y="190" tpage="default_0.bz2">spr_BalaVermelha_COLLAPSE THE WORLD BREATHES NULLVEIL_cb3b56d5-3e26-4788-96d6-1eb3a63ed80f.tpe</tpe>
+  <tpe x="50" y="190" tpage="default_0.bz2">spr_BalaVermelha_COLLAPSE THE WORLD BREATHES NULLVEIL_f706822f-af55-457f-9605-8eacd68eaabe.tpe</tpe>
+  <tpe x="30" y="210" tpage="default_0.bz2">spr_door_COLLAPSE THE WORLD BREATHES NULLVEIL_cfc08097-32e7-4a71-ab4a-d28c3c24d113.tpe</tpe>
+  <tpe x="50" y="210" tpage="default_0.bz2">spr_EnemyParent_COLLAPSE THE WORLD BREATHES NULLVEIL_151a22e0-d72b-4e14-a409-e3babd9ec267.tpe</tpe>
+  <tpe x="70" y="110" tpage="default_0.bz2">spr_parede_solida_COLLAPSE THE WORLD BREATHES NULLVEIL_781c86a0-52ea-44bc-b2a0-c179525ea6e7.tpe</tpe>
+  <tpe x="70" y="130" tpage="default_0.bz2">spr_slime_COLLAPSE THE WORLD BREATHES NULLVEIL_dd9d8211-3d49-4e69-b46b-97b5bad2996a.tpe</tpe>
+  <tpe x="70" y="144" tpage="default_0.bz2">spr_BalaAzul_COLLAPSE THE WORLD BREATHES NULLVEIL_36e790fd-f861-4d14-ba32-40b30ac91ee6.tpe</tpe>
+  <tpe x="70" y="160" tpage="default_0.bz2">spr_BalaAzul_COLLAPSE THE WORLD BREATHES NULLVEIL_f706822f-af55-457f-9605-8eacd68eaabe.tpe</tpe>
+  <tpe x="70" y="176" tpage="default_0.bz2">spr_BalaAmarela_COLLAPSE THE WORLD BREATHES NULLVEIL_f706822f-af55-457f-9605-8eacd68eaabe.tpe</tpe>
+</TextureGroup>

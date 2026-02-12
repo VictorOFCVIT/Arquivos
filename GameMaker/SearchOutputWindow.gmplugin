@@ -1,0 +1,38 @@
+{
+  "name": "SearchOutputWindow",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "SearchOutputWindow",
+      "localised_name": "SearchOutputWindow_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "SearchOutputWindow",
+          "version": "1.0",
+          "path": "SearchOutputWindow.dll",
+          "checksum": "patZ2sz7o4QxIIKQ3mH1iIuz3bcH2muUKiDmG1UgVGc="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        },
+        {
+          "dependency_name": "SearchAndReplaceHotkeys",
+          "version": "^1.0"
+        }
+      ]
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "g3P\u002Bvjk4dUgKQHUGtuaRkWgv/Yj3Sco4F4wsDYUnyV/qsSvVMlX2ierToSh3cdCE0Wk162zmjeI2JMDq03BHUmeK7o1jXHrM6/dsrQmrO41hbVTS74GLt/HIJv1dcooXiN2qScLmweFgztcOCnLOL9mCHhwxr4U1Clt9Qk5SWQQ=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

@@ -1,0 +1,90 @@
+{
+  "$HotkeyCollection": "v1",
+  "Hotkeys": [
+    {
+      "$Hotkey": "v1",
+      "Combo": [
+        {
+          "$HotkeyCombo": "v1",
+          "Keys": "Q",
+          "Modifier": "Control, Shift"
+        }
+      ],
+      "Description": "Internal dev command",
+      "IsListed": false,
+      "Localisation": null,
+      "Name": "Start GMLVisualMaker"
+    },
+    {
+      "$Hotkey": "v1",
+      "Combo": [
+        {
+          "$HotkeyCombo": "v1",
+          "Keys": "N",
+          "Modifier": "Control, Shift"
+        }
+      ],
+      "Description": "Internal dev - Make a new Drag and Drop Library",
+      "IsListed": false,
+      "Localisation": "",
+      "Name": "New Library"
+    },
+    {
+      "$Hotkey": "v1",
+      "Combo": [
+        {
+          "$HotkeyCombo": "v1",
+          "Keys": "L",
+          "Modifier": "Control, Shift"
+        }
+      ],
+      "Description": "Internal dev - Expand the localisation strings",
+      "IsListed": false,
+      "Localisation": "",
+      "Name": "Expand Localisation"
+    },
+    {
+      "$Hotkey": "v1",
+      "Combo": [
+        {
+          "$HotkeyCombo": "v1",
+          "Keys": "E",
+          "Modifier": "Control, Shift"
+        }
+      ],
+      "Description": "Internal dev - Export the DnD library",
+      "IsListed": false,
+      "Localisation": "",
+      "Name": "Export Library"
+    },
+    {
+      "$Hotkey": "v1",
+      "Combo": [
+        {
+          "$HotkeyCombo": "v1",
+          "Keys": "T",
+          "Modifier": "Alt"
+        }
+      ],
+      "Description": "Internal dev - Preview the current DnD node",
+      "IsListed": false,
+      "Localisation": "",
+      "Name": "Preview Node"
+    },
+    {
+      "$Hotkey": "v1",
+      "Combo": [
+        {
+          "$HotkeyCombo": "v1",
+          "Keys": "E",
+          "Modifier": "Alt"
+        }
+      ],
+      "Description": "Internal dev - Evaluate the current DnD node",
+      "IsListed": false,
+      "Localisation": "",
+      "Name": "Evaluate Node"
+    }
+  ],
+  "Source": "GML Visual Editor"
+}

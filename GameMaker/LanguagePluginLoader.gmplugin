@@ -1,0 +1,33 @@
+{
+  "name": "LanguagePluginLoader",
+  "bundle_version": "1.0",
+  "bundle_description": "",
+  "required": false,
+  "feature_flag": "",
+  "plugins": [
+    {
+      "plugin_name": "LanguagePluginLoader",
+      "localised_name": null,
+      "plugin_version": "1.0",
+      "type": "loader",
+      "plugin_data": {
+        "supported_types": [
+          "language"
+        ]
+      },
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "LanguagePluginLoader",
+          "version": "1.0",
+          "path": "LanguagePluginLoader.dll",
+          "checksum": "OH9sO1WhtKKUbNuGtU8h7R5zljG7OiAYgEFl7/6ENYA="
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "na2C6uR9ZDh13Q7w1bYx4EIS3Gnj6UxReOj/mcUBEmvpY00vhYGYQpI9ynBvZ\u002B2q5VzkryvGfXXkQXb1N37YUzw/ce0L387lKBrcKjOV55N9LNjvLGVnfRvYVki/Q1TmOOWPYmK4yfMVKQ6pOxHDngkl71VS5lacGF9XBqF27tI=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

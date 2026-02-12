@@ -1,0 +1,29 @@
+{
+  "name": "SourceControlGit",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "SourceControlGit",
+      "localised_name": "source_control_git_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "SourceControlGit",
+          "version": "1.0",
+          "path": "SourceControlGit.dll",
+          "checksum": "cKwlhaZ6FQnKyW9mqotok7cDa82liy\u002Bnq1/aJ/2\u002BZzg="
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "t5WfmW8VC9tdYTfkeGDGgan1jcU1ly97f4JUYmmDWMP0dHjNCrjNO0Z0PfoymJPAb75Xj3piPnfi43eeG6nI4t58\u002B5zW9Xr4\u002BjJ7hZehtx8KBcg3WCPZrHAbtO0If/nzdtPPc2n6Aa\u002BEUgFivMrc/00P0MgZLmSzANJFJyvlbfs=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

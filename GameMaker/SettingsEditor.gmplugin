@@ -1,0 +1,48 @@
+{
+  "name": "SettingsEditor",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "SettingsEditorHotkeys",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "hotkey",
+      "plugin_data": {
+        "files": [
+          "Hotkeys/SettingsEditorHotkeys.json"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    },
+    {
+      "plugin_name": "SettingsEditor",
+      "localised_name": "SettingsEditor_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "SettingsEditor",
+          "version": "1.0",
+          "path": "SettingsEditor.dll",
+          "checksum": "vJAyAHK4bj1wWkB/Gfy16CV1JuvYP3esK6Qg\u002BbliBEQ="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        }
+      ]
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "Af\u002B\u002Bp60B7ye/LobfHD09T46C1Lm/ItUZrVWO0o1d1ZoEGNsrBxIxeI1G7VhJJYKv0dNL5FrUwzILCSNGt/EsdPZDPDo/O8WFUOm25UyKZTyBKkqh91SjGO1V1Db9xjWwsjdnbkKQSqiNF\u002BXu6n3rZgdfIsnPVvU6GXSbFkmTlg0=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

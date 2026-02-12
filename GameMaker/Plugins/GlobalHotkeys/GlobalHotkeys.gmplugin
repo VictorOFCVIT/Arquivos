@@ -1,0 +1,26 @@
+{
+  "name": "GlobalHotkeys",
+  "bundle_version": "1.0.0",
+  "bundle_description": "Global hotkeys",
+  "required": false,
+  "feature_flag": "",
+  "plugins": [
+    {
+      "plugin_name": "GlobalHotkeys",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "hotkey",
+      "plugin_data": {
+        "files": [
+          "GlobalHotkeys.json"
+        ]
+      },
+      "description": "Global hotkeys",
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "d2\u002BA/KqcZMqAPY2gRNUl2ZgAH6XgrTjzvXYmLkkaZ8k90OkrS3jad6lVufqK6d5jFroU1yWJOYXAfr1KVgexUd7eADAqVaecT2IJsGUiQw5/OFQsC8DuFadTGz0YRC/qCdZ5550NK8dO/LM2nAKwjzNvLjW1gkQHEuOb7MDIQEo=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

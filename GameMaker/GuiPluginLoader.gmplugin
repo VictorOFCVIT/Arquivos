@@ -1,0 +1,33 @@
+{
+  "name": "GuiPluginLoader",
+  "bundle_version": "1.0.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "GuiPluginLoader",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "loader",
+      "plugin_data": {
+        "supported_types": [
+          "gui"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [
+        {
+          "assembly_name": "GuiPluginLoader",
+          "version": "1.0.0",
+          "path": "GuiPluginLoader.dll",
+          "checksum": "8wIC2\u002B\u002Bv\u002BZm1w7fQgHg2MFeX/\u002BDAVxS1HjxbAaFEG7U="
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "lve\u002BO6R0YpXIYnvdmv\u002BMNn/JI\u002Bksw12b1GMNhHoE8O07hpL9JjsZ8uIPQl\u002BHPhXJGOvAaCIx75w5MluwZp7Ih6QonPCeMslwQc799J6E/jszhFQmqRHNOKtgtgMtyPqzSzVhxqyvF5MgDh6bb9v4VVTXNwL12C4Qai56rlvCg5c=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

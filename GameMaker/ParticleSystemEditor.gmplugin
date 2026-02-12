@@ -1,0 +1,56 @@
+{
+  "name": "ParticleSystemEditor",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "ParticleSystemEditor",
+      "localised_name": "particle_system_editor_name",
+      "plugin_version": "1.0",
+      "type": "Resource Editor",
+      "plugin_data": {
+        "Editable": [
+          {
+            "ResourceType": "GMParticleSystem",
+            "MinVersion": "1.0",
+            "MaxVersion": "0.0"
+          }
+        ]
+      },
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "ParticleSystemEditor",
+          "version": "1.0",
+          "path": "ParticleSystemEditor.dll",
+          "checksum": "lnQscWcw52wIbmYknzkWBydPp0wmHrSaocBURYsvY0c="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "SequenceEditingHotkeys",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "ParticleSystemEditorHotkeys",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "hotkey",
+      "plugin_data": {
+        "files": [
+          "Hotkeys/ParticleSystemEditorHotkeys.json"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "PKKpl9BooBcDHeKr1wKZg1p4LdMNqIq/ikq4IGYnHC7vdfQ37id3Z9LBHVUrjEJziicTKA8xvBXlxOXCbpwDjOE/SC6c9m3BiBzbWI8JPmJ\u002Bjg1otsCULus7EG\u002B3Dot/qLHAWyygHwDCrsn3pqw71m\u002B7LG4iB\u002BGygZ0Lf\u002B1lFvs=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

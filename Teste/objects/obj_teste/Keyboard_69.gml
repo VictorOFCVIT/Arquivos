@@ -1,0 +1,1 @@
+show_message("Você é muito feio.")

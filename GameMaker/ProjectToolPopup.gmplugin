@@ -1,0 +1,29 @@
+{
+  "name": "ProjectToolPopup",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "ProjectToolPopup",
+      "localised_name": "projecttool_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "ProjectToolPopup",
+          "version": "1.0",
+          "path": "ProjectToolPopup.dll",
+          "checksum": "42qVDNc7HD8ktjMifv4NWh8q54D7Rp2yWFROLYRgcfA="
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "i5Wf5UOFgPfT6/QcHWKtp9lvn4c3lU6NGxpY9PX90jzd/d1VNUQGDYowMyF2ZeXLbf1mzoEOeRUTpLHLh9lM5bkXDmEMrql6p/flLFW95um1pCw6G8IK8j6YgnlKUaV6yqdAI6EpTdBUaw2uvEdWJfs4xRpBIxfL5ed5VG7WAY4=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

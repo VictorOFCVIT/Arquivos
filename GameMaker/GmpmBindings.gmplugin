@@ -1,0 +1,34 @@
+{
+  "name": "GmpmBindings",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "GmpmBindings",
+      "localised_name": null,
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": null,
+      "required_assemblies": [
+        {
+          "assembly_name": "GmpmBindings",
+          "version": "1.0",
+          "path": "GmpmBindings.dll",
+          "checksum": "HmKtzRVCwHYuJoADlVYJQbGJwTeNHz5zqfHFNuh66cM="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "PackageManager",
+          "version": "^1.0"
+        }
+      ]
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "ZieFY\u002BmA/Al7A/BDznzrOi\u002Btou6oA7eF6qfLuWNapjV\u002BsdXJbgkyZbZ6YOLpLq\u002B/JNLOPceusMOSPPT6h7F\u002Bgb\u002BN8MllMcOMnNObDWpI91DeOc0/lG/p/r3CBUiqb6PHyVR7fJCTMjgRSu8ceWB7zC1OHqmZy8K1pp/DC4zW6Xc=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

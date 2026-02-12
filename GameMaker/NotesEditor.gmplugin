@@ -1,0 +1,43 @@
+{
+  "name": "NotesEditor",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "NotesEditor",
+      "localised_name": "notes_editor_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "NotesEditor",
+          "version": "1.0",
+          "path": "NotesEditor.dll",
+          "checksum": "5GghZ4QTwFiksXHUyCeChQVa\u002BjRdS\u002BmxXvZvEZODE00="
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "plugin_name": "NotesEditorGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "skins": [
+          "NotesEditorGUI/Skins/Dark"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "b\u002ByTz5vbb9OnXilTqKGOp0U6kvHsENv9ICoKQDrMf0\u002B3x4KLqU2ax1\u002BHgzeUWjCIjn1ChbcEknqH74yXpW0tMSsi/mysPetam0GjSF\u002B1uYHJ6kWwTKAat3u9BVdG\u002B\u002B9tq7RVu5okDseltDp1zlu3wC8jrvlf5ooO5zzidRIB6MY=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

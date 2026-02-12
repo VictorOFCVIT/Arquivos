@@ -1,0 +1,66 @@
+{
+  "name": "BreakpointPlugins",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "BreakpointPlugins",
+      "localised_name": "BreakpointPlugins_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "BreakpointPlugins",
+          "version": "1.0",
+          "path": "BreakpointPlugins.dll",
+          "checksum": "bSXcNXfaNh5N3V0qaddA9BpxzJihijKnIA3\u002BSJ8n6Bk="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonUI",
+          "version": "^1.0"
+        },
+        {
+          "dependency_name": "CodeEditor2",
+          "version": "^1.0"
+        }
+      ]
+    },
+    {
+      "plugin_name": "BreakpointPluginsGUI",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "gui",
+      "plugin_data": {
+        "skins": [
+          "BreakpointPluginsGUI/Skins/Dark"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    },
+    {
+      "plugin_name": "BreakpointHotkeys",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "hotkey",
+      "plugin_data": {
+        "files": [
+          "./Hotkeys/BreakpointHotkeys.json"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "DZn7KhOdShTL7Mqh5zwsisKx7lAgJeFuhfskL3RpldHFaCatfawuRpcZwX3geFbK/MjTbYGSPcLyOhLHAPBEbIgvbLa3a9QRXq3pxhQ7TIIuv6vFExKVvghmqMF/CGDkn1YYzMEHdl5ny63Nb1FitsJ149QAN9L8q7rH9TIhTzE=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

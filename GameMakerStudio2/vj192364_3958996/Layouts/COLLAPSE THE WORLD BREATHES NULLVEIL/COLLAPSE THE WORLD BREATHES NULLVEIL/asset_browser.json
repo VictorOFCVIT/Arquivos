@@ -1,0 +1,98 @@
+{
+  "Version": 1,
+  "Favourites": [],
+  "RecentItems": [
+    {
+      "name": "funcoes_customizaveis",
+      "path": "scripts/funcoes_customizaveis/funcoes_customizaveis.yy"
+    },
+    {
+      "name": "obj_personagem",
+      "path": "objects/obj_personagem/obj_personagem.yy"
+    },
+    {
+      "name": "criador_de_armas",
+      "path": "scripts/criador_de_armas/criador_de_armas.yy"
+    },
+    {
+      "name": "obj_EnemyParent",
+      "path": "objects/obj_EnemyParent/obj_EnemyParent.yy"
+    },
+    {
+      "name": "obj_DamageEnemy",
+      "path": "objects/obj_DamageEnemy/obj_DamageEnemy.yy"
+    },
+    {
+      "name": "obj_DamageParent",
+      "path": "objects/obj_DamageParent/obj_DamageParent.yy"
+    },
+    {
+      "name": "obj_slime",
+      "path": "objects/obj_slime/obj_slime.yy"
+    },
+    {
+      "name": "spr_EnemyParent",
+      "path": "sprites/spr_EnemyParent/spr_EnemyParent.yy"
+    },
+    {
+      "name": "obj_BalaAzul",
+      "path": "objects/obj_BalaAzul/obj_BalaAzul.yy"
+    },
+    {
+      "name": "obj_BalaAmarela",
+      "path": "objects/obj_BalaAmarela/obj_BalaAmarela.yy"
+    }
+  ],
+  "Filters": [],
+  "AssetColours": [
+    {
+      "Key": "rooms/Room1/Room1.yy",
+      "Value": "#7F80FF00"
+    },
+    {
+      "Key": "folders/Objetos.yy",
+      "Value": "#7FFFFF00"
+    },
+    {
+      "Key": "folders/Sprites.yy",
+      "Value": "#7FFF80FF"
+    },
+    {
+      "Key": "folders/Player.yy",
+      "Value": "#7FFF8000"
+    },
+    {
+      "Key": "folders/Rooms.yy",
+      "Value": "#7F80FF00"
+    },
+    {
+      "Key": "folders/Scripts.yy",
+      "Value": "#7F00FFFF"
+    },
+    {
+      "Key": "folders/Armas.yy",
+      "Value": "#7FFF8080"
+    },
+    {
+      "Key": "folders/Inimigos.yy",
+      "Value": "#7F4040FF"
+    }
+  ],
+  "Palette": [
+    "#FF4040FF",
+    "#FFFF80FF",
+    "#FFFF8080",
+    "#FFFF8000",
+    "#FFFFFF80",
+    "#FF80FF00",
+    "#FF80C0FF",
+    "#FF0000FF",
+    "#FF00FFFF",
+    "#FF00FF00",
+    "#FFFFFF00",
+    "#FFFF0000",
+    "#FFFF00FF",
+    "#FF4040FF",
+    "#FFFF80FF"
+  ]
+}

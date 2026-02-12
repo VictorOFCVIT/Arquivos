@@ -1,0 +1,43 @@
+{
+  "name": "GMLVisualMaker",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "GMLVisualMakerHotkeys",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "hotkey",
+      "plugin_data": {
+        "files": [
+          "Hotkeys/GMLVisualMakerHotkeys.json"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [],
+      "dependencies": []
+    },
+    {
+      "plugin_name": "GMLVisualMaker",
+      "localised_name": "gml_visual_maker_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "GMLVisualMaker",
+          "version": "1.0",
+          "path": "GMLVisualMaker.dll",
+          "checksum": "TNIALPMa1ivP9//FEZrGEJQ\u002BrbCWKB3e1PcE5\u002BTQ8uw="
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "LMF65vDjuD\u002BnNwr8TTIYfNS1W3sISQbwo7FokO/7hSWTADRywGOxHWOgEVXELemRkU\u002BKtdabhIVYTUYwWJRwtQe6nJ05F5Y5g1HXmMK7qUg/Jol\u002BGfBMljqG43u\u002By6o8bK9EXXssadlKNw0O1fpVGCn44sAJQahUvAPYlvGU8Jk=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

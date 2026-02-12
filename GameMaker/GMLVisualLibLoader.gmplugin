@@ -1,0 +1,33 @@
+{
+  "name": "GMLVisualLibLoader",
+  "bundle_version": "1.0.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "GMLVisualLibLoader",
+      "localised_name": null,
+      "plugin_version": "1.0.0",
+      "type": "loader",
+      "plugin_data": {
+        "supported_types": [
+          "gmlvisuallib"
+        ]
+      },
+      "description": null,
+      "required_assemblies": [
+        {
+          "assembly_name": "GMLVisualLibLoader",
+          "version": "1.0.0",
+          "path": "GMLVisualLibLoader.dll",
+          "checksum": "QVP1YhKVfVNNXtTbg6pfOV6i/\u002Bb2mKlkDYBpxprE4cs="
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "ItIu3y6LDRyztA4dDoSCeHkv3XRhCDq6G2lDaFu6rW\u002BreHB/hsG8PAUY/\u002B\u002B6N6RA2/9SlJ095q3286Dn/toeHiajUj0iIeSxWT\u002Bk86mjvB6/AxXHTPA5G9ZEL3xZPjRDdWF7kPRn224RwwXeuIrgjhDaFG4lkKqvsIDGBz1gCXM=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}

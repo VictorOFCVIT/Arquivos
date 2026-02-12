@@ -1,0 +1,38 @@
+{
+  "name": "CodeDiagnostics",
+  "bundle_version": "1.0",
+  "bundle_description": null,
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "CodeDiagnostics",
+      "localised_name": "CodeDiagnostics_name",
+      "plugin_version": "1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "",
+      "required_assemblies": [
+        {
+          "assembly_name": "CodeDiagnostics",
+          "version": "1.0",
+          "path": "CodeDiagnostics.dll",
+          "checksum": "L9POXC\u002BsjnnRGK9IWObqiVs8Eq7qnO9HZhE5ca2TMYw="
+        }
+      ],
+      "dependencies": [
+        {
+          "dependency_name": "CommonPluginFunctionality",
+          "version": "^1.0"
+        },
+        {
+          "dependency_name": "TextEditor2Hotkeys",
+          "version": "^1.0"
+        }
+      ]
+    }
+  ],
+  "author": "GameMaker",
+  "signature": "ToYJc4eo2YYK9SkpLP5\u002BR9d7aJ96zXodYOP\u002BDRHWKxfU4320qmnFhmjV8SIxtRq5\u002Br5BhNO1vVnthhe\u002BOLeA2j\u002BbsM0OXJtWTXuYge/kHMr6H2DgvMXHBz3G4mQM\u002BH3FqEY3Ca7g7sqxCDqo4IhtMysdVfY/zh0JtOanHBavInQ=",
+  "verify": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSb834J6/quzSGBeX8GITpJLKmBtj8zAvhObUl2Iefax7zRNifDT/WdtTyxs9G7ahCzV7Gt8mINbFR6Xbz/riOovIifl8UgHe6JZoEroy0g5zavbjdClX2UnKZBJL5VgpBNxlrZSyVhBkJv14X\u002BK85u41ug08aBrcEBqYIBEFZfQIDAQAB"
+}
